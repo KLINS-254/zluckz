@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="LUCKY BOX — Pick a box and test your luck.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+  <title>LUCKY BOX</title>
+</head>
+<body>
+  <main class="app">
+    <header class="brand">
+      <div class="brand-mark">✦</div>
+      <h1>LUCKY <span>BOX</span></h1>
+      <p>PICK A BOX. REVEAL YOUR LUCK.</p>
+    </header>
+
+    <section class="boxes" aria-label="Six mystery boxes">
+      <button class="mystery-box purple" data-box="0" disabled><span class="box-number">BOX 01</span><span class="gift">?</span><span class="box-lock">LOCKED</span></button>
+      <button class="mystery-box red" data-box="1" disabled><span class="box-number">BOX 02</span><span class="gift">?</span><span class="box-lock">LOCKED</span></button>
+      <button class="mystery-box blue" data-box="2" disabled><span class="box-number">BOX 03</span><span class="gift">?</span><span class="box-lock">LOCKED</span></button>
+      <button class="mystery-box gold" data-box="3" disabled><span class="box-number">BOX 04</span><span class="gift">?</span><span class="box-lock">LOCKED</span></button>
+      <button class="mystery-box green" data-box="4" disabled><span class="box-number">BOX 05</span><span class="gift">?</span><span class="box-lock">LOCKED</span></button>
+      <button class="mystery-box pink" data-box="5" disabled><span class="box-number">BOX 06</span><span class="gift">?</span><span class="box-lock">LOCKED</span></button>
+    </section>
+
+    <section class="payment" aria-label="Stake and M-Pesa payment">
+      <div class="section-title"><span></span> ENTER TO PLAY <span></span></div>
+      <label for="stake">STAKE AMOUNT <small>(KES)</small></label>
+      <input id="stake" type="number" min="1" max="250000" step="1" inputmode="numeric" placeholder="Enter stake amount">
+      <label for="phone">M-PESA PHONE NUMBER</label>
+      <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="07XXXXXXXX">
+      <button id="payButton" class="pay-button">PAY WITH M-PESA <b>→</b></button>
+      <p id="status" class="status" role="status" aria-live="polite">Enter your stake and phone number to begin.</p>
+      <p class="fine-print">Sandbox test only. No real winnings or withdrawals are enabled.</p>
+    </section>
+    <footer>LUCKY BOX <span>•</span> PLAY RESPONSIBLY</footer>
+  </main>
+
+  <div id="overlay" class="overlay" aria-hidden="true">
+    <div id="resultCard" class="result-card">
+      <div id="resultParticles" class="particles"></div>
+      <div id="resultEmoji" class="result-emoji">🏆</div>
+      <h2 id="resultHeading">CONGRATULATIONS!</h2>
+      <p id="resultMessage">YOU WON!</p>
+      <div id="resultAmount" class="result-amount">KSh 0</div>
+      <button id="closeResult" class="close-button">CLOSE</button>
+      <p class="result-note">This result is final for this round.</p>
+    </div>
+  </div>
+  <button id="muteButton" class="mute" aria-label="Toggle sound">♫</button>
+  <script src="/script.js" defer></script>
+</body>
+</html>

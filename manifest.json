@@ -1,0 +1,11 @@
+{
+  "name": "LUCKY BOX",
+  "short_name": "LUCKY BOX",
+  "description": "Pick a box and reveal your luck.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b18",
+  "theme_color": "#090b18",
+  "orientation": "portrait",
+  "icons": []
+}

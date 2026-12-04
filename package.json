@@ -1,0 +1,10 @@
+{
+  "name": "lucky-box",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LUCKY BOX sandbox mystery box game",
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}
